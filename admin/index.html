@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>관리자 페이지로 이동합니다 · 북스타</title>
+<!-- 관리자 화면은 앱과 같은 저장소에 있어 semyung.bookstar.co.kr로 함께 옮겨갔다.
+     사서·관장님이 예전 주소(bookstar.co.kr/admin/)를 북마크해 두었을 수 있어 넘겨준다.
+     GitHub Pages는 서버 301을 못 쓰므로 즉시 이동 + canonical로 대신한다. -->
+<link rel="canonical" href="https://semyung.bookstar.co.kr/admin/">
+<meta name="robots" content="noindex,follow">
+<meta http-equiv="refresh" content="0; url=https://semyung.bookstar.co.kr/admin/">
+<script>location.replace('https://semyung.bookstar.co.kr/admin/' + location.search + location.hash);</script>
+<style>
+body{min-height:100vh;margin:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;
+  background:radial-gradient(1200px 600px at 50% -10%,#243056 0%,#1a2240 55%,#141a30 100%);
+  color:#f4f1ea;font-family:system-ui,-apple-system,'Malgun Gothic',sans-serif;text-align:center;padding:40px}
+.logo{font-size:20px;letter-spacing:.18em;font-weight:700;color:#c9a86a}
+.msg{font-size:15px;color:#d7dbe8}
+a{color:#c9a86a}
+</style>
+</head>
+<body>
+<div class="logo">bookstar</div>
+<div class="msg">관리자 페이지가 새 주소로 옮겨졌습니다.</div>
+<div class="msg"><a href="https://semyung.bookstar.co.kr/admin/">semyung.bookstar.co.kr/admin</a> 으로 이동 중…</div>
+</body>
+</html>
